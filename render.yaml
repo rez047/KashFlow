@@ -57,7 +57,7 @@ services:
         value: https://kashflow-api.onrender.com
 
 databases:
-  - name: kashflow-db
+  - name: kashflow-db-oregon
     databaseName: kashflow
     user: kashflow
     plan: free
